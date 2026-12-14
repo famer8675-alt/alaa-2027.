@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>إلى آلاء (قدورتي) ❤️ | 19.04.2026 - 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-gold">
+
+  <!-- كانفاس النجوم والألعاب النارية الخلفية -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- شريط التحكم العلوي (يظهر بعد فتح القفل) -->
+  <header id="top-bar" class="hidden">
+    <div class="brand-badge">F ❤️ A | قدورتي</div>
+    <div class="controls">
+      <button id="theme-btn" class="icon-btn" title="تغيير الألوان">🎨</button>
+      <button id="music-btn" class="icon-btn" title="الموسيقى">🎵</button>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       المرحلة 0: خزنة الدخول المزدوجة
+       ========================================== -->
+  <section id="lock-screen" class="lock-container">
+    <div class="lock-card glass-panel">
+      <div class="lock-icon" id="lock-emoji">🔒</div>
+      <h1 class="lock-title">خزنة خاصة بـ <span>قدورتي</span></h1>
+      <p id="lock-step-label" class="step-badge">الخطوة 1 من 2</p>
+      <p id="lock-question" class="lock-desc">
+        اكتبي تاريخ اليوم اللي الدنيا نورت فيه بوجودك؟
+      </p>
+
+      <div class="input-group">
+        <input type="text" id="secret-input" placeholder="يوم . شهر . سنة" autocomplete="off" inputmode="numeric" />
+        <button id="unlock-btn" class="primary-btn">فتح الخزنة ✨</button>
+      </div>
+      <p id="lock-error" class="error-msg"></p>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       المحتوى الرئيسي للموقع (يفتح بعد فك الشفرة)
+       ========================================== -->
+  <main id="main-content" class="hidden">
+
+    <!-- 1. الترحيب الذكي حسب الوقت -->
+    <section class="hero-section reveal">
+      <div class="time-greeting" id="time-greeting">✨ أهلاً بيكي في عالمنا يا قدورتي</div>
+      <h1 class="hero-title">كل سنة وإنتي <span>سندي وقدورتي</span></h1>
+      <p class="hero-subtitle">
+        من صحوبية بدأت في <strong>19 أبريل 2026</strong>، لحد ما بقيتي أهم إنسانة في دنيتي.. الموقع ده معمول ليكي إنتي وبس يا <strong>آلاء</strong>.
+      </p>
+      <div class="scroll-hint">اسحبي لتحت عشان تبدأي الرحلة 👇</div>
+    </section>
+
+    <!-- 2. العدادات الحية (ميلادها + بدايتكم) -->
+    <section class="section reveal">
+      <h2 class="section-title">⏳ أرقام بتحكي حكايتنا</h2>
+      <div class="counters-grid">
+        <div class="counter-box glass-panel">
+          <h3>من يوم 17.10.2008</h3>
+          <p class="counter-caption">والدنيا كسبت أحلى روح فيها</p>
+          <div class="timer-display" id="birth-timer">
+            <div><span id="b-days">0</span><small>يوم</small></div>
+            <div><span id="b-hours">0</span><small>ساعة</small></div>
+            <div><span id="b-mins">0</span><small>دقيقة</small></div>
+            <div><span id="b-secs">0</span><small>ثانية</small></div>
+          </div>
+        </div>
+
+        <div class="counter-box glass-panel highlight-border">
+          <h3>من يوم 19.04.2026</h3>
+          <p class="counter-caption">وأنا كسبت دنيتي كلها بوجودك</p>
+          <div class="timer-display" id="us-timer">
+            <div><span id="u-days">0</span><small>يوم</small></div>
+            <div><span id="u-hours">0</span><small>ساعة</small></div>
+            <div><span id="u-mins">0</span><small>دقيقة</small></div>
+            <div><span id="u-secs">0</span><small>ثانية</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. تفاعل مسح الضباب (هي شايفاك وانت مش شايفها) -->
+    <section class="section reveal">
+      <h2 class="section-title">🌫️ سر البداية في طريق الدروس</h2>
+      <p class="section-desc">امسحي الضباب بصباعك على الكارت اللي تحت ده عشان تشوفي الحقيقة 👇</p>
+      
+      <div class="scratch-wrapper glass-panel">
+        <div class="scratch-secret-content">
+          <div class="secret-icon">👀❤️</div>
+          <h3>كنتي شايفاني.. وأنا مش شايفك!</h3>
+          <p>
+            "في الأول كنتي بتشوفيني في كل درس وكل صبحية، وأنا كنت عارف روحك وقلبك بس لسه مش عارف ملامحك.. بس الظاهر إن قلبي كان شايفك وحاسس بيكي قبل عيني ما تشوفك بكتير."
+          </p>
+        </div>
+        <canvas id="scratch-canvas"></canvas>
+      </div>
+    </section>
+
+    <!-- 4. خريطة النجوم ليلة 19.04.2026 -->
+    <section class="section reveal">
+      <h2 class="section-title">🌌 شكل السماء ليلة 19 أبريل 2026</h2>
+      <div class="starmap-card glass-panel">
+        <canvas id="starmap-canvas" width="300" height="300"></canvas>
+        <div class="starmap-info">
+          <span class="coords">30°02'N 31°14'E • 19.04.2026</span>
+          <p>ده ترتيب النجوم في السماء في الليلة اللي اتكلمنا فيها لأول مرة.. الليلة اللي بدأت فيها أحلى صحوبية في حياتي.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. مقياس التوافق الكوميدي -->
+    <section class="section reveal">
+      <h2 class="section-title">📊 إحصائياتنا الرسمية</h2>
+      <div class="stats-card glass-panel">
+        <div class="stat-row">
+          <div class="stat-label"><span>☀️ الصحيان بدري للمذاكرة سوا</span><span>100%</span></div>
+          <div class="progress-bar"><div class="progress-fill" style="width: 100%"></div></div>
+        </div>
+        <div class="stat-row">
+          <div class="stat-label"><span>🛡️ الوقوف جنب بعض في الفرح والحزن</span><span>100%</span></div>
+          <div class="progress-bar"><div class="progress-fill" style="width: 100%"></div></div>
+        </div>
+        <div class="stat-row">
+          <div class="stat-label"><span>❤️ خوفنا على بعض</span><span>∞ لا نهائي</span></div>
+          <div class="progress-bar"><div class="progress-fill rainbow-fill" style="width: 100%"></div></div>
+        </div>
+        <div class="score-board">
+          <span>🏆 مين شاف التاني الأول في الدروس؟</span>
+          <strong>آلاء (1) — فارس (0) 😄</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. محطات رحلة 2026 + تعويض هدية 17 أكتوبر -->
+    <section class="section reveal">
+      <h2 class="section-title">🛤️ محطاتنا في 2026</h2>
+      <div class="timeline">
+        <div class="timeline-item glass-panel">
+          <span class="t-date">19.04.2026</span>
+          <h3>🤝 بداية الصحوبية الحقيقية</h3>
+          <p>يوم ما اتكلمنا لأول مرة، ومن ساعتها وإحنا مش مجرد صحاب، إحنا روح واحدة بتفهم بعض من غير كلام.</p>
+        </div>
+
+        <div class="timeline-item glass-panel">
+          <span class="t-date">كل صبحية</span>
+          <h3>⏰ منبه الصبح والمذاكرة</h3>
+          <p>أحلى ذكريات لما كنا بنصحى بدري مخصوص عشان نشجع بعض ونذاكر سوا كل حاجة، وتعبنا مع بعض خطوة بخطوة.</p>
+        </div>
+
+        <div class="timeline-item glass-panel">
+          <span class="t-date">في الحلوة والمرة</span>
+          <h3>🤍 سند وضهر لبعض</h3>
+          <p>في الفرح بنضحك من قلبنا، وفي الزعل أو الضيق بنكون أول سند لبعض.. وخوفنا على بعض هو أغلى نعمة.</p>
+        </div>
+
+        <div class="timeline-item glass-panel special-oct">
+          <span class="t-date">17.10.2026 • دَين غالي</span>
+          <h3>🎁 اعتراف وتعويض عيد ميلادك</h3>
+          <p>
+            عارف إني مجبتلكيش هدية يوم 17 أكتوبر اللي فات.. بس مكنتش عايز أجيبلك أي حاجة تقليدية، كنت مستني أعملك حاجة متتكررش وتفضل معاكي طول العمر.
+          </p>
+          <button id="oct-gift-btn" class="gold-btn">افتحي تعويض 17 أكتوبر ✨</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. نبض القلب المشترك (اللمس الطويل) -->
+    <section class="section reveal">
+      <h2 class="section-title">💓 نبضنا واحد</h2>
+      <p class="section-desc">حطي صباعك على البصمة لمدة 3 ثواني ومتشيليهوش..</p>
+      <div class="pulse-container glass-panel">
+        <div id="heart-hold-btn" class="fingerprint-btn">
+          <span class="fp-icon">🫀</span>
+          <div class="pulse-ring"></div>
+        </div>
+        <p id="pulse-status">اضغطي مطولاً هنا يا قدورتي...</p>
+        <div id="pulse-secret" class="hidden pulse-revealed">
+          "لو الدنيا كلها وقفت ضدك، افتكري إن في قلب بيدق عشانك ومعاكي في كل لحظة."
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. برطمان الطوارئ والكبسولات (بما فيها وصية الصلاة والدعاء) -->
+    <section class="section reveal">
+      <h2 class="section-title">🫙 برطمان الطوارئ لـ 2027</h2>
+      <p class="section-desc">افتحي أي كبسولة وقت ما تحتاجيها طول السنة:</p>
+      <div class="capsules-grid">
+        <button class="capsule-btn c-prayer" data-type="prayer">🕌 أغلى وصية ليكي</button>
+        <button class="capsule-btn c-sad" data-type="sad">🌧️ لو متضايقة</button>
+        <button class="capsule-btn c-study" data-type="study">📚 لو مكسلة تذاكري</button>
+        <button class="capsule-btn c-miss" data-type="miss">🥺 لو وحشتك</button>
+        <button class="capsule-btn c-happy" data-type="happy">🎉 لو فرحانة</button>
+      </div>
+    </section>
+
+    <!-- 9. كورة الحظ: اسألي فارس -->
+    <section class="section reveal">
+      <h2 class="section-title">🔮 اسألي فارس في أي وقت</h2>
+      <div class="magic-ball-card glass-panel">
+        <div id="magic-ball" class="magic-ball">
+          <div class="ball-inner" id="magic-answer">دوسي هنا يا قدورتي</div>
+        </div>
+        <small>لو محتارة في حاجة أو محتاجة تشجيع دوسي على الكورة</small>
+      </div>
+    </section>
+
+    <!-- 10. كوبونات ووعود 2027 (بدون خروج وفطار، مربوطة بواتساب) -->
+    <section class="section reveal">
+      <h2 class="section-title">🎟️ وعود وكوبونات 2027</h2>
+      <p class="section-desc">اختاري أي كوبون وهيبعتلي رسالة على واتساب عشان أنفذهولك فوراً:</p>
+      <div class="coupons-grid">
+        <div class="coupon-card glass-panel">
+          <div class="c-header">وعد #1 • أبدي</div>
+          <h3>🛡️ وعد السند والضهر</h3>
+          <p>موجود جنبك في أي وقت، فرح أو زعل، من غير ما تطلبي وقبل ما تتكلمي.</p>
+          <button class="wa-coupon-btn" data-coupon="وعد السند والضهر 🛡️">تفعيل الوعد 💬</button>
+        </div>
+
+        <div class="coupon-card glass-panel">
+          <div class="c-header">كوبون #2 • مذاكرة</div>
+          <h3>📖 تسهيل أي درس صعب</h3>
+          <p>تلخيص أي جزء واقف معاكي وأسهر أذاكره معاكي لحد ما تفهميه 100%.</p>
+          <button class="wa-coupon-btn" data-coupon="كوبون تسهيل المذاكرة والتلخيص 📖">استخدام الكوبون 💬</button>
+        </div>
+
+        <div class="coupon-card glass-panel">
+          <div class="c-header">كوبون #3 • منبه</div>
+          <h3>☀️ صحيان مخصوص بدري</h3>
+          <p>أصحيكي وأشجعك على المذاكرة الصبح مهما كنت مطبق أو تعبان.</p>
+          <button class="wa-coupon-btn" data-coupon="كوبون الصحيان بدري للمذاكرة ☀️">استخدام الكوبون 💬</button>
+        </div>
+
+        <div class="coupon-card glass-panel">
+          <div class="c-header">كوبون #4 • VIP</div>
+          <h3>👑 حكم على المزاج</h3>
+          <p>طلب واحد أو قرار يخصنا تختاريه إنتي ويتنفذ فوراً من غير أي نقاش.</p>
+          <button class="wa-coupon-btn" data-coupon="كوبون حكم على المزاج VIP 👑">استخدام الكوبون 💬</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. توقيع العهد بصباعها -->
+    <section class="section reveal">
+      <h2 class="section-title">✍️ عهد 2027 بينا</h2>
+      <div class="signature-card glass-panel">
+        <p>ارسمي إمضاءك أو قلب صغير بصباعك هنا كعهد إننا نفضل سند لبعض في 2027:</p>
+        <canvas id="sig-canvas" width="300" height="150"></canvas>
+        <div class="sig-actions">
+          <button id="clear-sig-btn" class="secondary-btn">مسح 🗑️</button>
+          <button id="save-sig-btn" class="primary-btn">اعتماد العهد ✅</button>
+        </div>
+        <div id="certificate-box" class="hidden certificate">
+          <h4>📜 وثيقة عهد وسند رسمية</h4>
+          <p>تم الاتفاق بين <strong>فارس</strong> و <strong>آلاء (قدورتي)</strong> على البقاء معاً في الفرح والحزن، والمذاكرة والدعاء، من <strong>19.04.2026</strong> وإلى ما شاء الله.</p>
+          <img id="sig-preview" alt="توقيع قدورتي" />
+          <span class="cert-stamp">مُعتمد لـ 2027 ❤️</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. الرسالة الختامية + القلب النيون + الألعاب النارية -->
+    <section class="section finale-section reveal">
+      <div class="neon-heart-wrapper">
+        <div class="neon-heart">
+          <span>F ❤️ A</span>
+          <small>قدورتي</small>
+        </div>
+      </div>
+
+      <div class="letter-paper glass-panel">
+        <h2>رسالة من قلبي لـ آلاء في 2027 💌</h2>
+        <div id="typewriter-letter" class="letter-body"></div>
+        <div class="letter-sign">— أخوكي وسندك، فارس</div>
+      </div>
+
+      <button id="fireworks-btn" class="mega-btn">🎆 احتفلي ببداية 2027 معايا 🎆</button>
+
+      <!-- ردود الفعل الفورية على واتساب -->
+      <div class="reaction-box">
+        <p>خلصتي؟ ابعتيلي إحساسك دلوقتي بلمسة واحدة:</p>
+        <div class="emojis-row">
+          <button class="react-btn" data-msg="شوفت الهدية ومتأثرة أوي بجد 😭❤️">😭<span>متأثرة</span></button>
+          <button class="react-btn" data-msg="أحلى هدية في الدنيا يا فارس، ربنا يخليك ليا ❤️✨">❤️<span>بحبك</span></button>
+          <button class="react-btn" data-msg="مبسوطة أوي بكل تفصيلة عملتها عشاني 🥰🎉">🥰<span>مبسوطة</span></button>
+          <button class="react-btn" data-msg="يا سيدي على قدورتك.. مش ناسي أي تفصيلة 🥺💖">🥺<span>قدورتك</span></button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- نافذة منبثقة (Modal) للكبسولات وهدية أكتوبر -->
+  <div id="custom-modal" class="modal hidden">
+    <div class="modal-content glass-panel">
+      <button id="close-modal" class="close-btn">✖</button>
+      <div id="modal-icon" class="modal-icon">💌</div>
+      <h3 id="modal-title">عنوان</h3>
+      <p id="modal-body">المحتوى</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
